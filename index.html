@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Achados e Perdidos</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 900px; margin: 30px; padding: 15px; }
+        form { display: grid; gap: 10px; background: #f9f9f9; padding: 15px; border-radius: 8px; 
+        margin-bottom: 25px; }
+        input,  button { padding: 8px; font-size: 14px }
+    button { cursor: pointer; background: #007bff; color: white; border: none; border-radius: 4px}
+    </style>
+</head>
+<body> 
+    <h1> Sistema de AChados e Perdidos </h1>
+    <!--Formulário para registro de itens achados ou perdidos-->
+    <form id="form-cadastro">
+        <h3>Cadastrar Novo Item Encontrado</h3>
+        <input type="text" id="titulo" placeholder="Título do Item (ex: Garrafa Azul)" required>
+        <input type="text" id="descricao" placeholder="Descrição (cor, marca, detalhes... )" required>
+        <input type="text" id="local" placeholder="Local onde foi encontrado (ex: Quadra)" required>
+        <input type="text" id="data-encontro" required>
+    </form>
+
+    <!--Tabela de Listagem -->
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Título</th>
+                <th>Decrição</th>
+                <th>Local</th>
+                <th>Data</th>
+                <th>Status</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <!--O JavaScripit vai preencher este tbody automaticamente-->
+        <tbody id="tabela-itens"></tbody>
+    </table>
+
+    <!--Importa o JavaScript que faz as requisições para Python-->
+    <script src="script.js"></script>
+</body>
+</html>
+        
+
