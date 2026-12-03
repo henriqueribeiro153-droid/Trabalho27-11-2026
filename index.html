@@ -5,12 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Achados e Perdidos</title>
     <style>
-        body { font-family: Arial, sans-serif; max-width: 900px; margin: 30px; padding: 15px; }
-        form { display: grid; gap: 10px; background: #f9f9f9; padding: 15px; border-radius: 8px; 
-        margin-bottom: 25px; }
+        body { font-family: Arial, sans-serif; max-width: 900px; margin: 30px; padding: 15px;
+     align-items: center; }
+
+        form { display: grid; gap: 10px; background: #1d488a; padding: 15px; border-radius: 8px; 
+        margin-bottom: 25px;  }
+
         input,  button { padding: 8px; font-size: 14px }
-    button { cursor: pointer; background: #007bff; color: white; border: none; border-radius: 4px}
-    </style>
+
+    button { cursor: pointer; background: #6492d6; color: rgb(252, 252, 252); border: none; border-radius: 4px}
+
+    table { width: 100%; border-collapse: collapse;}
+    th, td { border: 1px solid #000000; padding: 8px; text-align: left; }    </style>
 </head>
 <body> 
     <h1> Sistema de AChados e Perdidos </h1>
@@ -21,6 +27,7 @@
         <input type="text" id="descricao" placeholder="Descrição (cor, marca, detalhes... )" required>
         <input type="text" id="local" placeholder="Local onde foi encontrado (ex: Quadra)" required>
         <input type="text" id="data-encontro" required>
+        <button type="submit">Cadastrar Item</button>
     </form>
 
     <!--Tabela de Listagem -->
